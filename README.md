@@ -5,3 +5,4 @@
 
 rv32i- base isa (40 instructions) implementation is done, and stored in src/ folder
 check script to run differnt testbenches, for now only alu and rf verified
+# VLSI_Lab_project
